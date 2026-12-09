@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew Valley - Farming</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Stardew Valley</h1>
+    <p>Grow crops and build your farm</p>
+
+    <nav>
+        <a href="index.html">About</a>
+        <a href="characters.html">Characters</a>
+        <a href="farming.html" aria-current="page">Farming</a>
+        <a href="activities.html">Other Activities</a>
+        <button id="themeToggle" type="button" aria-pressed="false">
+            Dark Mode
+        </button>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Farming in Stardew Valley</h2>
+        <p>
+            Farming is one of the main activities in Stardew Valley. Players can purchase seeds, plant crops, water them, and harvest them when they are fully grown.
+        </p>
+
+        <p>
+            Different crops grow during different seasons. Planning ahead is important because most seasonal crops will die when the season changes.
+        </p>
+
+        <img
+            src="images/farming.png"
+            alt="A farm with crops, trees, and buildings in Stardew Valley"
+            class="main-image"
+        >
+    </section>
+
+    <section>
+        <h2>Farming Seasons</h2>
+
+        <div class="card-grid">
+            <article class="info-card">
+                <h3>Spring</h3>
+                <p>
+                    Spring is the first season of the year. Profitable crops include parsnips, potatoes, cauliflower, and strawberries.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>Summer</h3>
+                <p>
+                    Summer provides opportunities to grow melons, blueberries, corn, and tomatoes.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>Fall</h3>
+                <p>
+                    Fall crops include pumpkins and cranberries.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>Winter</h3>
+                <p>
+                    Most outdoor crops cannot grow during winter. Players often spend this season mining, fishing, upgrading tools, and preparing for the next year.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="calculator">
+        <h2>Crop Profit Calculator</h2>
+
+        <p>
+            Want to know how much money you could make from your crops? Select a crop and enter how many you plan to harvest.
+        </p>
+        <p>Note: This calculator only takes the base cost and sell price, expect prices to be lower than your actual amount.This does not take into account for replanting.
+
+        </p>
+        <form id="profitForm">
+
+            <label for="cropSelect">Choose a crop:</label>
+
+            <select id="cropSelect" required>
+                <option value="">Select a crop</option>
+            </select>
+
+            <label for="cropQuantity">Number of crops:</label>
+
+            <input
+                type="number"
+                id="cropQuantity"
+                min="1"
+                step="1"
+                placeholder="Enter quantity"
+                required
+            >
+
+            <button type="submit">Calculate Profit</button>
+
+        </form>
+
+        <div id="calculatorResult" aria-live="polite" role="status">
+            <p>Select a crop to calculate your potential profit.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Farming Tips</h2>
+        <ul>
+            <li>Check the season before purchasing seeds.</li>
+            <li>Water crops regularly unless you have sprinklers.</li>
+            <li>Save money for seeds before the next season.</li>
+            <li>Use fertilizer to improve crop quality or growth speed.</li>
+            <li>Plan your farm layout to make watering easier.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+        <p>
+            <a href="https://www.stardewvalley.net/">Official Stardew Valley Website</a>
+         </p>
+         <p>
+            <a href="https://stardewvalleywiki.com/Stardew_Valley_Wiki">Official Stardew Valley Wiki</a>
+        </p>
+</footer>
+
+</body>
+</html>
